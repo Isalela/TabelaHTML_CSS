@@ -1,0 +1,17 @@
+*{
+    background-color: pink;
+    font-size: 20px;
+    justify-items: center;
+    padding: 10px;
+}
+
+
+
+table, th, td {
+    border: 1px solid;
+    border-collapse: collapse; /*bordas se juntam e viram uma só borda*/
+}
+
+.idade{
+    text-align: center;
+}
